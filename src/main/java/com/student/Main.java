@@ -11,7 +11,7 @@ public class Main {
         try {
             Connection connection =
                     DBConnection.getConnection();
-
+            //branch testing
             System.out.println(
                     "MySQL Connected Successfully!"
             );
